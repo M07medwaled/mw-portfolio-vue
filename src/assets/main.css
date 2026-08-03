@@ -1,0 +1,423 @@
+/* ==========================================================================
+   Mohamed Waled — Black & Gold Luxury Theme
+   Overrides Bootstrap's light defaults to a dark, premium look.
+   ========================================================================== */
+
+:root {
+  --bg: #0B0B0B;
+  --bg-secondary: #151515;
+  --gold: #D4AF37;
+  --gold-light: #E8CC6E;
+  --gold-dim: #8A712A;
+  --ivory: #F5F5F5;
+  --muted: #B0B0B0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ivory);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--gold-light);
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.3);
+  color: var(--ivory);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-dim);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* ---------- Layout helpers ---------- */
+
+.section-pad {
+  padding: 6rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .section-pad {
+    padding: 8rem 3rem;
+  }
+}
+
+.bg-secondary-section {
+  background-color: var(--bg-secondary);
+}
+
+.text-gold {
+  color: var(--gold) !important;
+}
+.text-muted-gold {
+  color: var(--muted) !important;
+}
+
+.gold-text {
+  background: linear-gradient(135deg, var(--gold) 0%, #F5E7A8 50%, var(--gold) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(212, 175, 55, 0.8);
+  font-weight: 500;
+}
+
+.divider-gold {
+  height: 1px;
+  width: 4rem;
+  margin: 1.5rem auto 0;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+}
+.divider-gold.align-start {
+  margin: 1.5rem 0 0;
+}
+
+/* ---------- Glass + cards ---------- */
+
+.glass {
+  background: rgba(21, 21, 21, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.card-luxury {
+  background: rgba(21, 21, 21, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 1rem;
+  transition: all 0.4s ease;
+}
+.card-luxury:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 175, 55, 0.4);
+  box-shadow: 0 0 40px -10px rgba(212, 175, 55, 0.35);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--bg);
+  background: linear-gradient(135deg, var(--gold), var(--gold-light));
+  border: none;
+  border-radius: 999px;
+  transition: all 0.3s ease;
+}
+.btn-gold:hover {
+  color: var(--bg);
+  box-shadow: 0 0 60px -15px rgba(212, 175, 55, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--ivory);
+  background: transparent;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 999px;
+  transition: all 0.3s ease;
+}
+.btn-outline-gold:hover {
+  color: var(--ivory);
+  border-color: var(--gold);
+  box-shadow: 0 0 40px -10px rgba(212, 175, 55, 0.35);
+  transform: translateY(-2px);
+}
+
+/* ---------- Navbar ---------- */
+
+.mw-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1.25rem 1.5rem;
+  transition: all 0.4s ease;
+  background: transparent;
+}
+.mw-navbar.scrolled {
+  padding: 0.75rem 1.5rem;
+  background: rgba(21, 21, 21, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 10px 40px -20px rgba(0, 0, 0, 0.8);
+}
+
+.mw-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.mw-nav-link {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  background: none;
+  border: none;
+  transition: color 0.3s ease;
+}
+.mw-nav-link:hover,
+.mw-nav-link.active {
+  color: var(--gold);
+}
+
+/* ---------- Gold ambient glow background ---------- */
+
+.gold-glow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.gold-glow span {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  background: rgba(212, 175, 55, 0.08);
+  animation: glow 5s ease-in-out infinite;
+}
+.gold-glow span:nth-child(1) {
+  top: -10%;
+  left: 20%;
+  width: 500px;
+  height: 500px;
+}
+.gold-glow span:nth-child(2) {
+  top: 30%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  animation-delay: 1.5s;
+}
+.gold-glow span:nth-child(3) {
+  bottom: -10%;
+  left: 30%;
+  width: 450px;
+  height: 450px;
+  animation-delay: 3s;
+}
+@keyframes glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* ---------- Skill bars ---------- */
+
+.skill-track {
+  height: 3px;
+  width: 100%;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+.skill-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold), #F5E7A8);
+  box-shadow: 0 0 20px -5px rgba(212, 175, 55, 0.5);
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+  width: 0%;
+}
+
+/* ---------- Scroll reveal ---------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Path cards (Home page) ---------- */
+
+.path-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  padding: 3rem 2.5rem;
+  display: block;
+  transition: all 0.4s ease;
+}
+.path-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.5) !important;
+  box-shadow: 0 0 80px -20px rgba(212, 175, 55, 0.45);
+}
+.path-card:hover .path-card-glow {
+  opacity: 1;
+}
+.path-card-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.12), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.path-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: var(--gold);
+  font-size: 1.5rem;
+  transition: all 0.4s ease;
+}
+.path-card:hover .path-icon {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px -10px rgba(212, 175, 55, 0.35);
+}
+
+/* ---------- Animated role text ---------- */
+
+.role-text-wrap {
+  position: relative;
+  display: inline-block;
+  height: 1.3em;
+  min-width: 300px;
+  text-align: center;
+  vertical-align: bottom;
+}
+
+.role-fade-enter-active,
+.role-fade-leave-active {
+  transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+}
+.role-fade-enter-from {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.role-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-16px);
+}
+
+/* ---------- Project image placeholder ---------- */
+
+.project-thumb {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1c1c1c, #0B0B0B);
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem 1rem 0 0;
+}
+.project-thumb::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15), transparent 70%);
+}
+.project-thumb span {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.4rem;
+  color: rgba(212, 175, 55, 0.3);
+  position: relative;
+}
+.project-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  transition: transform 0.6s ease;
+}
+.card-luxury:hover .project-thumb-img {
+  transform: scale(1.05);
+}
+
+.tech-badge {
+  display: inline-block;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  background: rgba(212, 175, 55, 0.05);
+  color: rgba(212, 175, 55, 0.9);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
