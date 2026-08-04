@@ -74,11 +74,11 @@ export const frontendProjects = [
   {
     title: 'Élan — Perfume Boutique',
     description: 'A refined e-commerce storefront for a fragrance brand, featuring product filtering, an animated cart drawer, and a scent-finder quiz to guide first-time visitors.',
-    image: '/images/perfume.jpg',
+    image: '/images/header.jpg',
     tech: ['Vue.js', 'Bootstrap', 'JavaScript', 'REST APIs'],
     features: ['Category & scent-family filtering', 'Animated cart & checkout flow', 'Fully responsive product grid'],
     github: '#',
-    live: '#',
+    live: 'file:///C:/Users/HELAL/Desktop/LABS/LAB_15/My_F_Project/Perfumes_Store.html',
   },
   {
     title: 'CineBook — Cinema Booking',
@@ -92,17 +92,18 @@ export const frontendProjects = [
   {
     title: 'Directory — User Explorer',
     description: 'A dynamic directory app that fetches and renders live user data from a public REST API, with search, sorting, and detail views.',
+    image: '/images/dynamic.jpg',
     tech: ['JavaScript', 'HTML5', 'CSS3', 'REST APIs'],
     features: ['Live API data fetching', 'Dynamic DOM rendering', 'Search & sort controls'],
     github: '#',
     live: '#',
   },
-  {
-    title: 'Canvas Studio — Drawing Tool',
-    description: 'An HTML5 Canvas experiment for generative shape drawing, built during lab training to explore geometry, randomness, and canvas interaction.',
-    tech: ['HTML5 Canvas', 'JavaScript', 'CSS3'],
-    features: ['Randomized circle generation', 'Clear & reset controls', 'Smooth canvas interactions'],
-    github: '#',
-    live: '#',
-  },
+  // {
+  //   title: 'Canvas Studio — Drawing Tool',
+  //   description: 'An HTML5 Canvas experiment for generative shape drawing, built during lab training to explore geometry, randomness, and canvas interaction.',
+  //   tech: ['HTML5 Canvas', 'JavaScript', 'CSS3'],
+  //   features: ['Randomized circle generation', 'Clear & reset controls', 'Smooth canvas interactions'],
+  //   github: '#',
+  //   live: '#',
+  // },
 ]

@@ -110,7 +110,7 @@
     <section id="projects" class="section-pad">
       <SectionHeading eyebrow="Selected Work" title="Projects" />
       <div class="row g-4" style="max-width: 1000px; margin: 0 auto">
-        <div class="col-12 col-md-6" v-for="project in projects" :key="project.title">
+        <div class="col-12 col-md-6" v-for="(project in projects" :key="project.title">
           <ProjectCard :project="project" />
         </div>
       </div>
@@ -155,14 +155,17 @@
         </p>
         <div v-reveal class="d-flex flex-wrap justify-content-center gap-3">
           <a href="mailto:mohamedwaledsa@gmail.com" class="btn-outline-gold">
-            <i class="bi bi-envelope"></i> mohamedwaledsa@gmail.com
+            <i class="bi bi-envelope"></i> gmail
           </a>
-          <a href="www.linkedin.com/in/mohamed-waled-elsayed
-
-          " class="btn-outline-gold"><i class="bi bi-linkedin"></i> LinkedIn</a>
-          <a href="#" class="btn-outline-gold"><i class="bi bi-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/mohamed-waled-elsayed" target="_blank" class="btn-outline-gold">
+            <i class="bi bi-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/M07medwaled" target="_blank" class="btn-outline-gold">
+            <i class="bi bi-github"></i> Github
+          </a>
         </div>
-        <a v-reveal href="https://www.wozber.com/en-us/app/versions/local/story/personal" class="btn-gold"><i class="bi bi-download"></i> Download CV</a>
+        <a v-reveal href="https://www.wozber.com/en-us/app/versions/local/story/personal" class="btn-gold"><i
+            class="bi bi-download"></i> Download CV</a>
       </div>
     </section>
   </div>
