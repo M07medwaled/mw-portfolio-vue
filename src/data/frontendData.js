@@ -77,7 +77,7 @@ export const frontendProjects = [
     image: '/images/header.jpg',
     tech: ['Vue.js', 'Bootstrap', 'JavaScript', 'REST APIs'],
     features: ['Category & scent-family filtering', 'Animated cart & checkout flow', 'Fully responsive product grid'],
-    github: '#',
+    github: 'https://github.com/M07medwaled/Perfumes.git',
     live: 'https://m07medwaled.github.io/Perfumes/',
   },
   {
