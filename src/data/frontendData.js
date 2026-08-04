@@ -78,7 +78,7 @@ export const frontendProjects = [
     tech: ['Vue.js', 'Bootstrap', 'JavaScript', 'REST APIs'],
     features: ['Category & scent-family filtering', 'Animated cart & checkout flow', 'Fully responsive product grid'],
     github: '#',
-    live: 'file:///C:/Users/HELAL/Desktop/LABS/LAB_15/My_F_Project/Perfumes_Store.html',
+    live: 'https://m07medwaled.github.io/Perfumes/',
   },
   {
     title: 'CineBook — Cinema Booking',
