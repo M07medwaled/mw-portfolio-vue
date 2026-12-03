@@ -1,3 +1,4 @@
+
 <template>
   <header class="mw-navbar" :class="{ scrolled: isScrolled }">
     <nav class="d-flex align-items-center justify-content-between px-2 px-md-4">
@@ -19,6 +20,7 @@
         >
           {{ link.label }}
         </router-link>
+
         <button
           v-for="link in sectionLinks"
           :key="link.id"
@@ -30,8 +32,16 @@
       </div>
 
       <!-- Mobile toggle -->
-      <button class="btn text-gold d-md-none" @click="menuOpen = !menuOpen" aria-label="Toggle menu">
-        <i class="bi" :class="menuOpen ? 'bi-x-lg' : 'bi-list'" style="font-size: 1.5rem"></i>
+      <button
+        class="btn text-gold d-md-none"
+        @click="menuOpen = !menuOpen"
+        aria-label="Toggle menu"
+      >
+        <i
+          class="bi"
+          :class="menuOpen ? 'bi-x-lg' : 'bi-list'"
+          style="font-size: 1.5rem"
+        ></i>
       </button>
     </nav>
 
@@ -46,6 +56,7 @@
       >
         {{ link.label }}
       </router-link>
+
       <button
         v-for="link in sectionLinks"
         :key="link.id"
@@ -61,15 +72,18 @@
 <script>
 export default {
   name: 'AppNavbar',
+
   data() {
     return {
       isScrolled: false,
       menuOpen: false,
+
       pageLinks: [
         { label: 'Home', to: '/' },
         { label: 'Front-End', to: '/frontend' },
-        { label: 'Power BI', to: '/powerbi' },
+        { label: 'Flutter', to: '/flutter' },
       ],
+
       sectionLinks: [
         { label: 'About', id: 'about' },
         { label: 'Projects', id: 'projects' },
@@ -77,30 +91,40 @@ export default {
       ],
     }
   },
+
   mounted() {
     window.addEventListener('scroll', this.handleScroll)
   },
+
   beforeUnmount() {
     window.removeEventListener('scroll', this.handleScroll)
   },
+
   watch: {
     $route() {
       this.menuOpen = false
     },
   },
+
   methods: {
     handleScroll() {
       this.isScrolled = window.scrollY > 24
     },
+
     goToSection(id) {
-      const base = this.$route.path === '/powerbi' ? '/powerbi' : '/frontend'
-      this.menuOpen = false
-      if (this.$route.path === base) {
+      const base = this.$route.path
+
+      if (base === '/frontend' || base === '/flutter') {
         const el = document.getElementById(id)
-        if (el) el.scrollIntoView({ behavior: 'smooth' })
+
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' })
+        }
       } else {
-        this.$router.push(`${base}#${id}`)
+        this.$router.push(`/frontend#${id}`)
       }
+
+      this.menuOpen = false
     },
   },
 }
